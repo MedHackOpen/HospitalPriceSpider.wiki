@@ -21,4 +21,4 @@ it will return json data of the given file
  This `/api/data/google-spread-sheets` should be the reference to use for
  end point = `/api/data/google-spread-sheets/:id`
  
- see index.js in root dir for endpoint and maybe helpful comments
+ see nodejsModule/index.js in root dir for endpoint and maybe helpful comments

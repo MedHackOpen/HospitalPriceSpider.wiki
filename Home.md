@@ -5,7 +5,7 @@ Welcome to the HospitalPriceSpider wiki!
 ### Links
 
 * [[Api endpoints|API-endpoints]]
-* [[Config google frive api|Configure-google-drive-services-to-share-spreadsheets-via-their-api]]
+* [[Config google drive api|Configure-google-drive-services-to-share-spreadsheets-via-their-api]]
 
 ***
 

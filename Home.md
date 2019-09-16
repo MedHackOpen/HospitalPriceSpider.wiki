@@ -1,4 +1,13 @@
 Welcome to the HospitalPriceSpider wiki!
+
+***
+
+### Links
+[[Api endpoints|API-endpoints]]
+[[Config google frive api|Configure-google-drive-services-to-share-spreadsheets-via-their-api]]
+
+***
+
 ### Folder structure
 1. ./browserJS testing stuff
 

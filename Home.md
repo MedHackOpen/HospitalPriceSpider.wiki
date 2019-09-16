@@ -11,3 +11,6 @@ Welcome to the HospitalPriceSpider wiki!
 5. ./rawXlsxs contains .xlsx (spreadsheets) files to process
 
 6. ./SQLs contains .sql files to process
+
+Check the api endpoints to test
+[[Api endpoints|API-endpoints]]

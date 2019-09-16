@@ -20,6 +20,6 @@ it will return json data of the given file
  app dir ./nodejsModule/client_secret.json, client_email: 'Value to share'). 
  This `/api/data/google-spread-sheets` should be the reference to use for
  end point = `/api/data/google-spread-sheets/:id`
-To setup your google application to use with this **endpoint refer **[[HERE|Configure-google-drive-services-to-share-spreadsheets-via-their-api]]
+To setup your google application to use with this endpoint refer [[HERE|Configure-google-drive-services-to-share-spreadsheets-via-their-api]].
  
  see nodejsModule/index.js in root dir for endpoint and maybe helpful comments

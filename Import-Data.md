@@ -13,7 +13,8 @@
 NOTE: run this request only once, updating the table on a second request removes some required data(@TODO fix)
  
  . `/api/update/load-data-from-local-csv`, this endpoint should load data from csv files into procedures database
- see README.md in the rawCSVs folder on how to process the files 
+ see README.md in the rawCSVs folder on how to process the files. To avoid running into database memory error as of current implementation, move 5 files out of the processed folder and run the request, once success, move them elsewhere
+and get more files(5 or more depending on your database memory) out of the processed folder.
  
  .`/api/update/institutions-from-online-spreadsheet`, this endpoint should get data from a google
  spreadsheet and create or patch the institution table with the related items from the data

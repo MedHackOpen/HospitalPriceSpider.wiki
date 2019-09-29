@@ -1,16 +1,22 @@
-#STEP 2
-
-## Importing data from csv to database in relation to savedRepoTableName column in the spreadsheet
-
-If you wish to test with the data already imported in sql format, check files in `./SQLs` (root dir)
-
-.database_development.sql (contains all data from google spreadsheet and the related csv files saved locally)
-
-.institutions.sql(contains data in sql format from the google spreadsheet)
-
-.services.sql(contains data in sql format from the csv files in ./rawCSVs that are referenced by name from
- savedRepoTableName column in the spreadsheet)
+ ### Database related endpoints
  
- To test and help improve on the data import feature, follow the instructions at the top of this file,
- then head to `/api/load-data-from-csv` to import the data and compare 
+ #### To test these endpoints you must have mysql running in your local server on port 
+ 127.0.0.1, with username root, and password not set (edit later for user custom values)
+ also make sure you have the database by name as defined in database key in `./database/config/config.json`
+ in our case database_development for dev env. 
+ ##And head to the api endpoints to test and import data
+ 
+ .`/api/update-script` updates the database tables with the field structure(s) defined in the models folder
+  
+ .`/api/update/institutions-from-local-spreadsheet` This endpoint should create new or patch institutions 
+ table with data from a locally stored spreadsheet.(in our rawXlsxs folder)
+ 
+ . `/api/update/load-data-from-local-csv`, this endpoint should load data from csv files into procedures database
+ see README.md in the rawCSVs folder on how to process the files 
+ 
+ .`/api/update/institutions-from-online-spreadsheet`, this endpoint should get data from a google
+ spreadsheet and create or patch the institution table with the related items from the data
+ 
+ For developers see .nodejsModule/index.js in root dir for endpoint and maybe helpful comments
+
  

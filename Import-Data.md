@@ -10,6 +10,7 @@
   
  .`/api/update/institutions-from-local-spreadsheet` This endpoint should create new or patch institutions 
  table with data from a locally stored spreadsheet.(in our rawXlsxs folder)
+NOTE: run this request only once, updating the table on a second request removes some required data(@TODO fix)
  
  . `/api/update/load-data-from-local-csv`, this endpoint should load data from csv files into procedures database
  see README.md in the rawCSVs folder on how to process the files 

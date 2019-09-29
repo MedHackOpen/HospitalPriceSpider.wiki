@@ -4,6 +4,7 @@ CONTENTS
 
  * Database Endpoints
  * Search Endpoints
+ * Files and Files Data Endpoints
  * Test Endpoints
 
 NOTE: During development our app is configured to run at `http://localhost:3007/` you can change that though
@@ -11,15 +12,15 @@ NOTE: During development our app is configured to run at `http://localhost:3007/
 Database Endpoints
 ------------------
 
-./api/update-script updates the database tables with the field structure(s) defined in the models folder
+.`/api/update-script` updates the database tables with the field structure(s) defined in the models folder
 
-./api/update/institutions-from-local-spreadsheet This endpoint should create new or patch institutions table with data from a locally stored spreadsheet.(in our rawXlsxs folder) NOTE: run this request only once, updating the table on a second request removes some required data(@TODO fix)
+.`/api/update/institutions-from-local-spreadsheet` This endpoint should create new or patch institutions table with data from a locally stored spreadsheet.(in our rawXlsxs folder) NOTE: run this request only once, updating the table on a second request removes some required data(@TODO fix)
 
-. /api/update/load-data-from-local-csv, this endpoint should load data from csv files into procedures database see README.md in the rawCSVs folder on how to process the files. To avoid running into database memory error as of current implementation, move 5 files out of the processed folder and run the request, once success, move them elsewhere and get more files(5 or more depending on your database memory) out of the processed folder.
+. `/api/update/load-data-from-local-csv`, this endpoint should load data from csv files into procedures database see README.md in the rawCSVs folder on how to process the files. To avoid running into database memory error as of current implementation, move 5 files out of the processed folder and run the request, once success, move them elsewhere and get more files(5 or more depending on your database memory) out of the processed folder.
 
 If you prefer to load data from a google spreadsheet, head here ( Config google drive api ) first before going to the below endpoint
 
-./api/update/institutions-from-online-spreadsheet, this endpoint should get data from a google spreadsheet and create or patch the institution table with the related items from the data
+.`/api/update/institutions-from-online-spreadsheet`, this endpoint should get data from a google spreadsheet and create or patch the institution table with the related items from the data
 
 Search Endpoints
 ----------------

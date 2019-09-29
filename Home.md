@@ -5,7 +5,7 @@ Welcome to the HospitalPriceSpider wiki!
 ### Links
 
 * [[Configure database|Configure-database]]
-* [[Import data|Configure-database]]
+* [[Import data|Import-Data]]
 * [[Api endpoints|API-endpoints]]
 * [[Config google drive api|Configure-google-drive-services-to-share-spreadsheets-via-their-api]]
 

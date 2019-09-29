@@ -12,4 +12,4 @@
 
 5.Go to `/api/update-script` to create the tables required by our models.(make sure to have a database already as defined in step 2)
 
-After this, head to [[Import data|Import-Data]], to import data via our api ednpoints
+After this, head here ( [[Import data|Import-Data]] ), to import data via our api ednpoints

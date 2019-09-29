@@ -12,17 +12,18 @@ Welcome to the HospitalPriceSpider wiki!
 ***
 
 ### Folder structure
-1. ./browserJS testing stuff
+.`./browserJS` testing stuff
 
-2. ./nodejsModule contains nodejs app(s) to convert file formats and output that data via an api endpoint for others to consume
+.`./nodejsModule` contains nodejs app(s) to convert file formats and output that data via an api endpoint for others to consume
+see the **README.md** in this folder
 
-3. ./proposals project proposals in readme.md
+. `./proposals ` project proposals in readme.md
 
-4. ./rawCSVs contains .csv files to process
+. `./rawCSVs` contains .csv files to process(Check README.md in)
 
-5. ./rawXlsxs contains .xlsx (spreadsheets) files to process
+. `./rawXlsxs` contains .xlsx (spreadsheets) files to process
 
-6. ./SQLs contains .sql files to process
+. `./SQLs` contains .sql files to process (check README.md in )
 
-Check the api endpoints to test
-[[Api endpoints|API-endpoints]]
+Be test start with configuring your database here
+[[Configure database|Configure-database]]
